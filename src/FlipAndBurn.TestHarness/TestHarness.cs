@@ -200,6 +200,13 @@ namespace FlipAndBurn.TestHarness
                 if (failed) yield break;
             }
 
+            // Kris's Jibar fusion parts and Tightbeam under TweakScale (only when asked: "jibartweak").
+            if ((wanted ?? "").Split(',').Contains("jibartweak"))
+            {
+                yield return ProofJibarTweak();
+                if (failed) yield break;
+            }
+
             // Kris's Jibar Electric RCS Block under TweakScale: 50 %, 100 %, 200 % (only when asked: "jibarscale").
             if ((wanted ?? "").Split(',').Contains("jibarscale"))
             {
