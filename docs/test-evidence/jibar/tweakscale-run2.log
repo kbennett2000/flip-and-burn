@@ -1,0 +1,59 @@
+[LOG 17:22:56.263] Config(@PART[Jibar_FusionReactor_Small]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Small]:NEEDS[TweakScale]
+[LOG 17:22:56.263] Config(@PART[Jibar_FusionReactor_Medium]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Medium]:NEEDS[TweakScale]
+[LOG 17:22:56.263] Config(@PART[Jibar_FusionReactor_Large]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Large]:NEEDS[TweakScale]
+[LOG 17:22:56.263] Config(@PART[Jibar_PelletMaker]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_PelletMaker]:NEEDS[TweakScale]
+[LOG 17:22:56.263] Config(@PART[Jibar_PelletTank]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_PelletTank]:NEEDS[TweakScale]
+[LOG 17:22:56.263] Config(@PART[Jibar_TightbeamAntenna]:NEEDS[TweakScale]) JibarIndustries/jibar_TweakScale/@PART[Jibar_TightbeamAntenna]:NEEDS[TweakScale]
+Added   : JibarIndustries/jibar_TweakScale.cfg
+[LOG 17:23:03.074] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Small]:NEEDS[TweakScale] to JibarIndustries/Parts/Electrical/JibarFusionReactor/jibar_FusionReactorSmall/PART
+[LOG 17:23:03.108] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Medium]:NEEDS[TweakScale] to JibarIndustries/Parts/Electrical/JibarFusionReactor/jibar_FusionReactorMedium/PART
+[LOG 17:23:03.108] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_FusionReactor_Large]:NEEDS[TweakScale] to JibarIndustries/Parts/Electrical/JibarFusionReactor/jibar_FusionReactorLarge/PART
+[LOG 17:23:03.108] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_PelletMaker]:NEEDS[TweakScale] to JibarIndustries/Parts/Resources/JibarPelletMaker/jibar_PelletMaker/PART
+[LOG 17:23:03.109] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_PelletTank]:NEEDS[TweakScale] to JibarIndustries/Parts/Resources/JibarPelletTank/jibar_PelletTank/PART
+[LOG 17:23:03.109] [ModuleManager] Applying update JibarIndustries/jibar_TweakScale/@PART[Jibar_TightbeamAntenna]:NEEDS[TweakScale] to JibarIndustries/Parts/Utility/JibarTightbeamAntenna/jibar_TightbeamAntenna/PART
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Small has TweakScale: AS EXPECTED: 'Jibar Fusion Reactor, Small': 1 TweakScale modules, defaultScale 100, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Medium has TweakScale: AS EXPECTED: 'Jibar Fusion Reactor, Medium': 1 TweakScale modules, defaultScale 100, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Large has TweakScale: AS EXPECTED: 'Jibar Fusion Reactor, Large': 1 TweakScale modules, defaultScale 100, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.PelletMaker has TweakScale: AS EXPECTED: 'Jibar Pellet Maker': 1 TweakScale modules, defaultScale 2.5, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.PelletTank has TweakScale: AS EXPECTED: 'Jibar Pellet Tank': 1 TweakScale modules, defaultScale 1.25, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.TightbeamAntenna has TweakScale: AS EXPECTED: 'Jibar Tightbeam Antenna': 1 TweakScale modules, defaultScale 100, free True, type ScaleType {
+[LOG 17:28:27.108] [FlipAndBurn.Test] jibar tweak: Jibar.ElectricRCS has TweakScale: AS EXPECTED: 'Jibar Electric RCS Block': 1 TweakScale modules, defaultScale 100, free True, type ScaleType {
+[LOG 17:28:51.194] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Small: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 100 %
+[LOG 17:28:53.204] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Small as built: mass t 0.25, cost 60000, converter in JibarFuelPellets 2.17353E-06, converter out ElectricCharge 2000, holds JibarFuelPellets 20, holds ElectricCharge 400
+[LOG 17:28:55.207] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Small at 0.5x: AS EXPECTED: mass t 0.03125, cost 7500, converter in JibarFuelPellets 2.71692E-07, converter out ElectricCharge 250, holds JibarFuelPellets 2.5, holds ElectricCharge 50
+[LOG 17:28:57.212] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Small at 2x: AS EXPECTED: mass t 2, cost 480000, converter in JibarFuelPellets 1.73883E-05, converter out ElectricCharge 16000, holds JibarFuelPellets 160, holds ElectricCharge 3200
+[LOG 17:29:01.257] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Medium: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 100 %
+[LOG 17:29:03.260] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Medium as built: mass t 1.5, cost 250000, converter in JibarFuelPellets 2.17353E-05, converter out ElectricCharge 20000, holds JibarFuelPellets 200, holds ElectricCharge 4000
+[LOG 17:29:05.264] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Medium at 0.5x: AS EXPECTED: mass t 0.1875, cost 31250, converter in JibarFuelPellets 2.71692E-06, converter out ElectricCharge 2500, holds JibarFuelPellets 25, holds ElectricCharge 500
+[LOG 17:29:07.271] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Medium at 2x: AS EXPECTED: mass t 12, cost 2E+06, converter in JibarFuelPellets 0.000173883, converter out ElectricCharge 160000, holds JibarFuelPellets 1600, holds ElectricCharge 32000
+[LOG 17:29:11.283] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Large: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 100 %
+[LOG 17:29:13.287] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Large as built: mass t 6, cost 900000, converter in JibarFuelPellets 0.000217354, converter out ElectricCharge 200000, holds JibarFuelPellets 2000, holds ElectricCharge 40000
+[LOG 17:29:15.294] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Large at 0.5x: AS EXPECTED: mass t 0.75, cost 112500, converter in JibarFuelPellets 2.71692E-05, converter out ElectricCharge 25000, holds JibarFuelPellets 250, holds ElectricCharge 5000
+[LOG 17:29:17.301] [FlipAndBurn.Test] jibar tweak: Jibar.FusionReactor.Large at 2x: AS EXPECTED: mass t 48, cost 7.2E+06, converter in JibarFuelPellets 0.00173883, converter out ElectricCharge 1.6E+06, holds JibarFuelPellets 16000, holds ElectricCharge 320000
+[LOG 17:29:21.321] [FlipAndBurn.Test] jibar tweak: Jibar.PelletMaker: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 2.5 m
+[LOG 17:29:23.328] [FlipAndBurn.Test] jibar tweak: Jibar.PelletMaker as built: mass t 3, cost 30000, converter in ElectricCharge 4600.8, converter out JibarFuelPellets 0.00025
+[LOG 17:29:25.329] [FlipAndBurn.Test] jibar tweak: Jibar.PelletMaker at 0.5x: AS EXPECTED: mass t 0.375, cost 3750, converter in ElectricCharge 575.1, converter out JibarFuelPellets 3.125E-05
+[LOG 17:29:27.329] [FlipAndBurn.Test] jibar tweak: Jibar.PelletMaker at 2x: AS EXPECTED: mass t 24, cost 240000, converter in ElectricCharge 36806.4, converter out JibarFuelPellets 0.002
+[LOG 17:29:31.339] [FlipAndBurn.Test] jibar tweak: Jibar.PelletTank: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 1.25 m
+[LOG 17:29:33.344] [FlipAndBurn.Test] jibar tweak: Jibar.PelletTank as built: mass t 0.25, cost 20000, holds JibarFuelPellets 2000
+[LOG 17:29:35.350] [FlipAndBurn.Test] jibar tweak: Jibar.PelletTank at 0.5x: AS EXPECTED: mass t 0.03125, cost 2500, holds JibarFuelPellets 250
+[LOG 17:29:37.354] [FlipAndBurn.Test] jibar tweak: Jibar.PelletTank at 2x: AS EXPECTED: mass t 2, cost 160000, holds JibarFuelPellets 16000
+[LOG 17:29:44.375] [FlipAndBurn.Test] jibar tweak: Jibar.TightbeamAntenna: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 100 %
+[LOG 17:29:46.375] [FlipAndBurn.Test] jibar tweak: Jibar.TightbeamAntenna as built: mass t 1, cost 60000, antenna power 2E+12
+[LOG 17:29:48.380] [FlipAndBurn.Test] jibar tweak: Jibar.TightbeamAntenna at 0.5x: AS EXPECTED: mass t 0.25, cost 15000, antenna power 5E+11
+[LOG 17:29:50.383] [FlipAndBurn.Test] jibar tweak: Jibar.TightbeamAntenna at 2x: AS EXPECTED: mass t 4, cost 240000, antenna power 8E+12
+[LOG 17:29:57.421] [FlipAndBurn.Test] jibar tweak: Jibar.ElectricRCS: one Scale row in the VAB: AS EXPECTED: slider True, chooser False; as built 100 %
+[LOG 17:29:59.425] [FlipAndBurn.Test] jibar tweak: Jibar.ElectricRCS as built: mass t 0.04, cost 45, converter in ElectricCharge 318.75, converter out JibarPlasma 212.5, holds JibarPlasma 200, thrust kN 1
+[LOG 17:30:01.428] [FlipAndBurn.Test] jibar tweak: Jibar.ElectricRCS at 0.5x: AS EXPECTED: mass t 0.00707107, cost 7.95495, converter in ElectricCharge 56.3476, converter out JibarPlasma 37.565, holds JibarPlasma 25, thrust kN 0.176777
+[LOG 17:30:03.432] [FlipAndBurn.Test] jibar tweak: Jibar.ElectricRCS at 2x: AS EXPECTED: mass t 0.226274, cost 254.558, converter in ElectricCharge 1803.12, converter out JibarPlasma 1202.08, holds JibarPlasma 1600, thrust kN 5.65685
+[LOG 17:31:15.129] [FlipAndBurn.Test] jibar tweak: in orbit: 2x Large reactor mass t 48, cost 7.2E+06, converter in JibarFuelPellets 0.00173883, converter out ElectricCharge 1.6E+06, holds JibarFuelPellets 16000, holds ElectricCharge 320000 | 2x tank mass t 2, cost 160000, holds JibarFuelPellets 16000
+[LOG 17:31:15.129] [FlipAndBurn.Test] jibar tweak: 2x pellet tank in orbit holds the scaled amount: AS EXPECTED: 16000.0 of 16000.0 pellets (VAB at 2x: 16000.0; as built 2,000)
+[LOG 17:31:15.328] [FlipAndBurn.Test] jibar tweak: 2x Large reactor makes the scaled charge: AS EXPECTED: 1600000 electric charge a second over 0.08 game s (scaled rate 1600000; as built 200,000); charge 160004 of 324410; status '100.00% load'
+[LOG 17:31:15.328] [FlipAndBurn.Test] jibar tweak: 2x Large reactor burns the scaled pellets: AS EXPECTED: 1.7388E-003 pellets a second (scaled rate 1.7388E-003; as built 2.1735E-004); its own load 16000 lasts 426.0 Kerbin days (a Kerbin year is 426 days)
+[LOG 17:31:15.975] [FlipAndBurn.Test] jibar tweak: ALL AS EXPECTED
+TEST PASSED
+Checked: MechJeb settings identical to before the run (1805 files)
+Checked: /run/media/kb/2TB 02/SteamLibrary/steamapps/common/Kerbal Space Program/GameData/BetterTimeWarp/PluginData/BetterTimeWarp.cfg identical to before the run
+Checked: /run/media/kb/2TB 02/SteamLibrary/steamapps/common/Kerbal Space Program/settings.cfg identical to before the run
+Every check passed; the backup is deleted.
+Checked: the installed Flip and Burn build is unchanged (same checksums as before the run)
