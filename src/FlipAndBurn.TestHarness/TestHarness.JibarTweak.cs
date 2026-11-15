@@ -188,7 +188,9 @@ namespace FlipAndBurn.TestHarness
         {
             var r = new Dictionary<string, double>
             {
-                ["mass t"] = p.mass + p.GetModuleMass(p.mass),
+                // TweakScale sets the part's mass to the scaled figure and reports its change from the prefab's: the prefab's mass
+                // plus that change is what the VAB shows (part.mass plus it would count the change twice).
+                ["mass t"] = p.partInfo.partPrefab.mass + p.GetModuleMass(p.partInfo.partPrefab.mass),
                 ["cost"] = p.partInfo.cost + p.GetModuleCosts(p.partInfo.cost),
             };
             foreach (ModuleResourceConverter c in p.Modules.OfType<ModuleResourceConverter>())
