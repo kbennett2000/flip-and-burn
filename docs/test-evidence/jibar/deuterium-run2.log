@@ -1,0 +1,8 @@
+[LOG 09:12:51.786] [FlipAndBurn.Test] jibar deuterium: resource LqdDeuterium 'LqdDeuterium', density 0.0001624, flow STACK_PRIORITY_SEARCH
+[LOG 09:12:51.790] [FlipAndBurn.Test] jibar deuterium: the part loaded: AS EXPECTED: 'Jibar Deuterium Maker' by Jibar Industries, Utility; mass t 3, cost 30000, converter in ElectricCharge 180000, converter out LqdDeuterium 7.54; 1 TweakScale modules (type ScaleType {
+[LOG 09:13:19.598] [FlipAndBurn.Test] jibar deuterium: SPH: 'Jibar Deuterium Bebop', 103 parts, LqdDeuterium 81421.875 capacity
+[LOG 09:13:21.634] [FlipAndBurn.Test] jibar deuterium: the maker at half size (1.25 m) in the SPH: AS EXPECTED: as built 2.5 m: mass t 3, cost 30000, converter in ElectricCharge 180000, converter out LqdDeuterium 7.54 | at 1.25 m: mass t 0.375, cost 3750, converter in ElectricCharge 22500, converter out LqdDeuterium 0.9425 (TweakScale's stock rules: x0.125 for all three)
+[LOG 09:14:36.376] [FlipAndBurn.Test] jibar deuterium: in orbit: 81421.875 capacity in 7 parts; drained to 0.0 (3 s later)
+[LOG 09:14:41.401] [FlipAndBurn.Test] jibar deuterium: at 1x the tanks fill at about 7.54 a second: AS EXPECTED: 7.5400 a second over 3.0 game s; maker 'Operational', reactor 'Operational'
+[LOG 09:14:47.537] [FlipAndBurn.Test] jibar deuterium: over a short warp the tanks fill at about 7.54 a second: AS EXPECTED: 52 -> 22675 over 3000 game s: 7.5400 a second; full in 3.00 game hours from empty
+[LOG 09:14:47.537] [FlipAndBurn.Test] jibar deuterium: ALL AS EXPECTED
