@@ -214,6 +214,13 @@ namespace FlipAndBurn.TestHarness
                 if (failed) yield break;
             }
 
+            // Kris's Jibar Deuterium Maker on a copy of the Bebop Refueller (only when asked: "jibardeuterium").
+            if ((wanted ?? "").Split(',').Contains("jibardeuterium"))
+            {
+                yield return ProofJibarDeuterium();
+                if (failed) yield break;
+            }
+
             // Cycle 15, stage 1: fleet flights (only when asked: "fleetmun", "fleetduna").
             if ((wanted ?? "").Split(',').Contains("fleetmun"))
             {
